@@ -1,0 +1,13 @@
+{
+  "name": "mon-activite-auto",
+  "private": true,
+  "description": "Appli hors ligne de gestion de l'activité achat-revente auto (version téléphone vierge, publiée sur GitHub Pages).",
+  "scripts": {
+    "build": "python3 tools/build.py",
+    "test": "python3 tools/test_smoke.py"
+  },
+  "devDependencies": {
+    "d3": "7.9.2",
+    "xlsx": "0.18.5"
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+# Jamais de données réelles dans ce dépôt public
+*.xlsx
+*.xls
+*.csv
+sauvegarde*
+enc.json
+final/
+.DS_Store
