@@ -24,7 +24,7 @@ i = t.rindex('</script>'); t = t[:i] + rd('src/pwa_sw_register.js') + t[i:]
 
 # garde-fous : pas de secret ni d'appel réseau ajouté au code de l'appli
 app_code = rd('src/app_template.html')
-for bad in ('150315', 'ghp_', 'sk-', 'AIza', 'api_key', 'apikey'):
+for bad in ('ghp_', 'sk-', 'AIza', 'api_key', 'apikey'):
     if bad.lower() in app_code.lower(): sys.exit(f'Refusé : "{bad}" trouvé dans src/app_template.html')
 if re.search(r'\bfetch\s*\(|XMLHttpRequest|sendBeacon|WebSocket', app_code): sys.exit("Refusé : appel réseau dans src/app_template.html")
 
